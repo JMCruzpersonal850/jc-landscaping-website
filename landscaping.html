@@ -1,199 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Landscaping &amp; Bush Trimming in Pensacola, FL | JC Landscaping Professionals</title>
-<meta name="description" content="Landscaping and bush trimming in Pensacola, FL — hedge shaping, bed cleanouts, and mulch. Free estimates. Call JC Landscaping Professionals at (850) 480-1332.">
-<style>
-  :root { --green: #10b981; --green-dark: #0b7a56; --ink: #1a2e25; --muted: #5b6f65; --bg: #f6faf8; }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-  header { background: #fff; border-bottom: 1px solid #e5efe9; position: sticky; top: 0; z-index: 50; }
-  .nav { display: flex; align-items: center; justify-content: space-between; padding: 10px 20px; max-width: 1140px; margin: 0 auto; gap: 16px; }
-  .brand img { height: 84px; width: auto; display: block; }
-  .menu { display: flex; align-items: center; gap: 26px; }
-  .menu > a, .dropbtn { color: var(--ink); font-weight: 600; font-size: 16px; text-decoration: none; background: none; border: 0; cursor: pointer; font-family: inherit; padding: 10px 0; }
-  .menu > a:hover, .dropbtn:hover { color: var(--green-dark); }
-  .dropdown { position: relative; }
-  .drop-panel { display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: #fff; border: 1px solid #e5efe9; border-radius: 12px; box-shadow: 0 14px 40px rgba(12,43,31,.12); min-width: 320px; padding: 8px; }
-  .dropdown:hover .drop-panel, .dropdown:focus-within .drop-panel { display: block; }
-  .drop-panel a { display: block; padding: 11px 14px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 600; }
-  .drop-panel a:hover { background: #ecfdf5; color: var(--green-dark); }
-  .nav-right { display: flex; align-items: center; gap: 10px; }
-  .burger { display: none; background: none; border: 1px solid #e5efe9; border-radius: 10px; font-size: 22px; line-height: 1; padding: 9px 13px; cursor: pointer; color: var(--ink); }
-  .btn { display: inline-block; background: var(--green); color: #fff; font-weight: 700; padding: 13px 28px; border-radius: 10px; text-decoration: none; font-size: 17px; border: none; cursor: pointer; }
-  .btn:hover { background: var(--green-dark); }
-  .btn-outline { background: transparent; color: var(--green-dark); border: 2px solid var(--green); }
-  .btn-outline:hover { background: var(--green); color: #fff; }
-  .btn-call { white-space: nowrap; padding: 11px 20px; font-size: 16px; }
-  .hero { background: linear-gradient(rgba(10,40,28,.72), rgba(10,40,28,.55)), url('landscaping.jpg') center/cover; color: #fff; padding: 110px 0 96px; text-align: center; }
-  .hero .eyebrow { letter-spacing: 3px; font-size: 13px; font-weight: 700; color: #a7f3d0; margin-bottom: 14px; }
-  .hero h1 { font-size: clamp(32px, 6vw, 54px); line-height: 1.15; margin-bottom: 16px; }
-  .hero p { font-size: 18px; color: #d1fae5; max-width: 640px; margin: 0 auto 28px; }
-  .hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-  .hero .btn-outline { color: #fff; border-color: #fff; }
-  .hero .btn-outline:hover { background: #fff; color: var(--green-dark); }
-  .crumbs { background: #fff; border-bottom: 1px solid #e5efe9; padding: 12px 0; font-size: 14px; color: var(--muted); }
-  .crumbs a { color: var(--green-dark); text-decoration: none; font-weight: 600; }
-  section { padding: 64px 0; }
-  h2 { font-size: clamp(26px, 4vw, 36px); text-align: center; margin-bottom: 10px; }
-  .sub { text-align: center; color: var(--muted); max-width: 620px; margin: 0 auto 36px; font-size: 17px; }
-  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
-  .split img { width: 100%; border-radius: 16px; border: 1px solid #e5efe9; display: block; }
-  .split h2 { text-align: left; margin-bottom: 18px; }
-  .check { list-style: none; }
-  .check li { padding: 9px 0 9px 36px; position: relative; font-size: 16.5px; }
-  .check li::before { content: "✓"; position: absolute; left: 0; top: 10px; color: #fff; background: var(--green); width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; }
-  .about { background: #fff; border-top: 1px solid #e5efe9; border-bottom: 1px solid #e5efe9; }
-  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; text-align: left; }
-  .step { background: var(--bg); border: 1px solid #e5efe9; border-radius: 14px; padding: 24px 20px; }
-  .step .n { width: 38px; height: 38px; border-radius: 50%; background: var(--green); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; font-size: 18px; }
-  .step h3 { font-size: 17px; margin-bottom: 6px; color: var(--green-dark); }
-  .step p { color: var(--muted); font-size: 15px; }
-  .faq details { background: #fff; border: 1px solid #e5efe9; border-radius: 12px; padding: 16px 20px; margin-bottom: 12px; }
-  .faq summary { font-weight: 700; cursor: pointer; color: var(--green-dark); font-size: 17px; }
-  .faq p { color: var(--muted); margin-top: 8px; font-size: 16px; }
-  .call-band { background: var(--green-dark); color: #fff; text-align: center; padding: 48px 20px; }
-  .call-band h2 { margin-bottom: 8px; }
-  .call-band p { color: #d1fae5; margin-bottom: 22px; font-size: 17px; }
-  .call-band .btn { background: #fff; color: var(--green-dark); font-size: 20px; padding: 15px 40px; }
-  .call-band .btn:hover { background: #ecfdf5; }
-  footer { background: #0c2b1f; color: #a7f3d0; text-align: center; padding: 32px 20px; font-size: 14px; }
-  footer a { color: #fff; text-decoration: none; font-weight: 700; }
-  .flinks { margin-top: 10px; font-size: 14px; line-height: 2; }
-  .flinks a { color: #a7f3d0; font-weight: 600; margin: 0 6px; }
-  @media (max-width: 900px) {
-    .burger { display: block; }
-    .brand img { height: 64px; }
-    .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-bottom: 1px solid #e5efe9; box-shadow: 0 18px 40px rgba(12,43,31,.10); flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 16px; }
-    header.open .menu { display: flex; }
-    .menu > a, .dropbtn { text-align: left; width: 100%; padding: 13px 4px; border-top: 1px solid #f0f5f2; font-size: 17px; }
-    .dropdown .drop-panel { display: none; position: static; transform: none; box-shadow: none; border: 0; border-radius: 0; padding: 0 0 4px 14px; min-width: 0; }
-    .dropdown.open .drop-panel { display: block; }
-    .btn-call { padding: 10px 14px; font-size: 14px; }
-  }
-  @media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landscaping & Shrub Trimming in Pensacola, FL | JC Landscaping</title>
+<meta name="description" content="Landscape upgrades and shrub trimming in Pensacola and nearby areas. Mulch, plantings, bed shaping and curb appeal work that fits Northwest Florida conditions.">
+<link rel="canonical" href="https://jclandscapingprofessionals.com/landscaping.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JC Landscaping Professionals">
+<meta property="og:title" content="Landscaping & Shrub Trimming in Pensacola, FL | JC Landscaping">
+<meta property="og:description" content="Landscape upgrades and shrub trimming in Pensacola and nearby areas. Mulch, plantings, bed shaping and curb appeal work that fits Northwest Florida conditions.">
+<meta property="og:image" content="https://jclandscapingprofessionals.com/landscaping.jpg">
+<meta property="og:url" content="https://jclandscapingprofessionals.com/landscaping.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/logo-mark.jpg" type="image/jpeg">
+<meta name="theme-color" content="#0f2a1e">
+<link rel="stylesheet" href="/site.css">
+<script defer src="/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Landscaping & trimming","serviceType":"Landscaping & trimming","provider":{"@type":"LandscapingBusiness","name":"JC Landscaping Professionals","telephone":"(850) 480-1332","areaServed":"Pensacola, FL"},"areaServed":["Pensacola","Gulf Breeze","Navarre","Pace","Milton"],"description":"Landscape upgrades and shrub trimming in Pensacola and nearby areas. Mulch, plantings, bed shaping and curb appeal work that fits Northwest Florida conditions.","url":"https://jclandscapingprofessionals.com/landscaping.html"}</script>
 </head>
-<body>
-
-<header>
-  <div class="nav">
-    <a class="brand" href="index.html"><img src="logo.jpg" alt="JC Landscaping Professionals"></a>
-    <nav class="menu" id="menu">
-      <a href="index.html">Home</a>
-      <div class="dropdown">
-        <button class="dropbtn" type="button">Services ▾</button>
-        <div class="drop-panel">
-          <a href="sod-installation.html">Sod Installation</a>
-          <a href="irrigation.html">Irrigation Installation &amp; Maintenance</a>
-          <a href="lawn-care.html">Lawn Care — Residential &amp; Commercial</a>
-          <a href="privacy-fencing.html">Wood Privacy Fencing</a>
-          <a href="landscaping.html">Landscaping &amp; Bush Trimming</a>
-          <a href="flower-beds.html">Flower Bed Installation &amp; Maintenance</a>
-        </div>
+<body class="has-sticky-quote">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap navbar">
+  <a class="brand" href="/" aria-label="JC Landscaping Professionals home">
+    <img src="/logo-mark.jpg" alt="" width="58" height="42"><span>JC Landscaping<small>PROFESSIONALS</small></span>
+  </a>
+  <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+  <nav class="main-nav" id="main-nav" aria-label="Main">
+    <a href="/services.html" aria-current="page">Services</a>
+    <a href="/service-areas.html">Service areas</a>
+    <a href="/guides.html">Guides</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html">Contact</a>
+    <a class="button" href="/contact.html#estimate">Free estimate <span aria-hidden="true">↗</span></a>
+  </nav>
+</div></header>
+<main id="main">
+<nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><a href="/">Home</a> / <a href="/services.html">Services</a> / <span>Landscaping & trimming</span></div></nav>
+<section class="hero"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <span class="eyebrow">Landscaping · Pensacola area</span>
+    <h1>Landscaping and trimming.</h1>
+    <p class="lede">Shrubs shaped instead of shaved. Beds that look intentional. Plantings that can take the salt, the sun and the sandy soil.</p>
+    <div class="actions"><a class="button" href="#estimate">Get a free estimate <span aria-hidden="true">↗</span></a><a class="button button--quiet" href="tel:+18504801332">Call (850) 480-1332</a></div>
+  </div>
+  <figure class="hero-visual"><img src="/landscaping.jpg" alt="Trimmed shrubs and fresh mulch along the front of a home" fetchpriority="high"><figcaption>Landscaping & trimming · Pensacola &amp; surrounding areas</figcaption></figure>
+</div></section>
+<section class="section section--white"><div class="wrap split">
+  <div class="copy"><span class="eyebrow">Scope</span><h2>What we do</h2><p>Every property is different, so the estimate comes after we see it. These are the pieces we plan around.</p></div>
+  <ul class="feature-list"><li>Shrub and hedge shaping with clean lines and real form</li><li>Small ornamental tree limbing and thinning</li><li>Fresh mulch, bed edging and clean transitions to lawn</li><li>Plant selection for sun, shade, salt and drainage</li><li>Removing overgrown or failing plants and starting over</li><li>Front-yard curb appeal packages before a sale or event</li><li>Seasonal refreshes instead of a full redesign</li></ul>
+</div></section>
+<section class="section"><div class="wrap split">
+  <div class="copy"><span class="eyebrow">Local knowledge</span><h2>Plants that survive here, not just look good in a photo</h2><p>Coastal Northwest Florida is hard on plants: salt in the air, sandy soil that dries out fast, weeks of rain, and the occasional hard freeze north of town. The plants that thrive here — yaupon holly, coontie, saw palmetto, muhly grass, firebush, crape myrtle, Southern magnolia — look good because they belong here.</p><p>We’d rather plant fewer, better things and give them room than stuff a bed with annuals that die in August. Trimming is the same idea: shape the plant to its natural form instead of cutting it into a ball that fights its own growth.</p><p>If you’re not sure what’s wrong with a bed, send a photo or ask for a walkthrough. Sometimes the fix is mulch and pruning. Sometimes it’s drainage. We’ll say which.</p><div class="callout"><p><strong>Mulch depth:</strong> two to three inches is enough. Piled-up mulch against trunks and stems holds moisture where it shouldn’t and invites rot. We keep it off the wood.</p></div></div>
+  <figure><img src="/flowerbed.jpg" alt="Landscaping work in the Pensacola area" loading="lazy" decoding="async"></figure>
+</div></section>
+<section class="section section--soft"><div class="wrap">
+  <div class="intro"><div><span class="eyebrow">How it goes</span><h2>From first call to finished work.</h2></div><p>Three steps, no runaround. You’ll know the price and the plan before anything starts.</p></div>
+  <ol class="steps">
+    <li><span>01</span><h3>Tell us what you need</h3><p>Call, or send the form with the property address and a sentence about the work.</p></li>
+    <li><span>02</span><h3>Free on-site estimate</h3><p>We walk the property, talk through options and give you a written price for the agreed scope.</p></li>
+    <li><span>03</span><h3>We do the work</h3><p>We show up when we said, do the job, clean up, and walk it with you before we leave.</p></li>
+  </ol>
+</div></section>
+<section class="section"><div class="wrap"><div class="faq">
+  <h2>Questions we hear about this</h2>
+  <details><summary>How often should shrubs be trimmed?</summary><p>Most hedges need shaping two to four times a year in this climate. Spring-flowering shrubs should be pruned after they bloom so you don’t cut off next year’s flowers.</p></details>
+  <details><summary>Can you just refresh my beds without a full redesign?</summary><p>Yes. A cleanup, edge, fresh mulch and a few replacements often does more for curb appeal than a big new planting plan.</p></details>
+  <details><summary>Do you remove large trees?</summary><p>We handle shrubs and small ornamental trees. Large tree removal and heavy limbing should go to a licensed tree service — we’ll tell you when that’s the right call.</p></details>
+  <details><summary>Will you work with plants I already have?</summary><p>Yes. We prune and shape what’s healthy, remove what’s failing, and add only where it improves the bed.</p></details>
+  <details><summary>Do you offer landscape design?</summary><p>We offer practical planting plans and refreshes sized to the property. For full architectural drawings, you’d want a landscape architect.</p></details>
+</div></div></section>
+<section id="estimate" class="section section--soft"><div class="wrap quote">
+  <div class="quote-copy">
+    <span class="eyebrow">Free on-site estimates</span>
+    <h2>Get a free estimate.</h2>
+    <p>Tell us where the property is and what kind of work you need. We’ll follow up to talk through the job and set up an on-site visit.</p>
+    <p>Prefer to talk it through? <a href="tel:+18504801332">(850) 480-1332</a>.</p>
+    <p style="font-size:.9rem">Serving Pensacola, Gulf Breeze, Navarre, Pace, Milton and the neighborhoods between.</p>
+  </div>
+  <div class="quote-frame">
+    <iframe id="lcf-new-jc-landscaping" data-quote-frame title="JC Landscaping free estimate request form" src="https://app.getleadcontrol.com/#/lead-form/new-jc-landscaping" loading="lazy"></iframe>
+    <p class="frame-help">Can’t see the form? <a href="https://app.getleadcontrol.com/#/lead-form/new-jc-landscaping" target="_blank" rel="noopener">Open the estimate form</a> or <a href="tel:+18504801332">(850) 480-1332</a>.</p>
+  </div>
+</div></section>
+<section class="cta-band"><div class="wrap">
+  <div><h2>Want a price for your property?</h2><p>Tell us the address and the work. We serve Pensacola, Gulf Breeze, Navarre, Pace and Milton.</p></div>
+  <div class="actions"><a class="button" href="/contact.html#estimate">Get a free estimate <span aria-hidden="true">↗</span></a><a class="button button--quiet" href="tel:+18504801332">Call (850) 480-1332</a></div>
+</div></section>
+<section class="section section--white"><div class="wrap">
+  <div class="copy"><h2>Keep planning.</h2></div>
+  <div class="related"><h2>Other work we do</h2><ul><li><a href="/privacy-fencing.html">Wood privacy fencing</a></li><li><a href="/sod-installation.html">Sod installation</a></li><li><a href="/irrigation.html">Irrigation</a></li><li><a href="/lawn-care.html">Lawn care</a></li><li><a href="/flower-beds.html">Flower beds</a></li><li><a href="/commercial.html">Commercial grounds</a></li></ul></div>
+  <div class="related"><h2>Areas we serve</h2><ul><li><a href="/pensacola.html">Pensacola, FL</a></li><li><a href="/gulf-breeze.html">Gulf Breeze, FL</a></li><li><a href="/navarre.html">Navarre, FL</a></li><li><a href="/pace.html">Pace, FL</a></li><li><a href="/milton.html">Milton, FL</a></li></ul></div>
+</div></section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong>JC Landscaping Professionals</strong>
+        <p>Locally owned landscaping, lawn care and fencing for Pensacola and the surrounding Northwest Florida communities.</p>
+        <p style="margin-top:.8rem"><a href="tel:+18504801332">(850) 480-1332</a></p>
       </div>
-      <a href="/contact">Contact &amp; Free Estimate</a>
-    </nav>
-    <div class="nav-right">
-      <a class="btn btn-call" href="tel:+18504801332">Call (850) 480-1332</a>
-      <button class="burger" id="burger" aria-label="Menu">☰</button>
+      <div>
+        <strong>Services</strong>
+        <ul><li><a href="/privacy-fencing.html">Wood privacy fencing</a></li><li><a href="/sod-installation.html">Sod installation</a></li><li><a href="/irrigation.html">Irrigation</a></li><li><a href="/lawn-care.html">Lawn care</a></li><li><a href="/landscaping.html">Landscaping & trimming</a></li><li><a href="/flower-beds.html">Flower beds</a></li><li><a href="/commercial.html">Commercial grounds</a></li></ul>
+      </div>
+      <div>
+        <strong>Service areas</strong>
+        <ul><li><a href="/pensacola.html">Pensacola, FL</a></li><li><a href="/gulf-breeze.html">Gulf Breeze, FL</a></li><li><a href="/navarre.html">Navarre, FL</a></li><li><a href="/pace.html">Pace, FL</a></li><li><a href="/milton.html">Milton, FL</a></li></ul>
+      </div>
+      <div>
+        <strong>Company</strong>
+        <ul>
+          <li><a href="/about.html">About us</a></li>
+          <li><a href="/guides.html">Lawn &amp; landscape guides</a></li>
+          <li><a href="/faq.html">Questions &amp; answers</a></li>
+          <li><a href="/contact.html">Contact &amp; estimates</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
-</header>
-
-<div class="hero">
-  <div class="wrap">
-    <div class="eyebrow">PENSACOLA, FLORIDA</div>
-    <h1>Landscaping &amp; Bush Trimming</h1>
-    <p>Overgrown hedges, shaggy beds, tired curb appeal — we shape it up, clean it out, and keep it looking sharp.</p>
-    <div class="hero-ctas">
-      <a class="btn" href="tel:+18504801332">Call (850) 480-1332</a>
-      <a class="btn btn-outline" href="/contact">Get a Free Estimate</a>
-    </div>
-  </div>
-</div>
-
-<div class="crumbs"><div class="wrap"><a href="index.html">Home</a> / Services / <span>Landscaping &amp; Bush Trimming</span></div></div>
-
-<section>
-  <div class="wrap split">
-    <img src="landscaping.jpg" alt="Fresh landscape plantings along the front of a home">
-    <div>
-      <h2>What's included</h2>
-      <ul class="check">
-        <li>Hedge and shrub trimming and shaping</li>
-        <li>Overgrown shrub cutback and reshaping</li>
-        <li>Bed cleanouts and debris removal</li>
-        <li>Mulch refresh for a finished look</li>
-        <li>Small planting and bed installs</li>
-        <li>One-time cleanups or recurring upkeep</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="about">
-  <div class="wrap">
-    <h2>How it works</h2>
-    <p class="sub">Simple from first call to sharp hedges.</p>
-    <div class="steps">
-      <div class="step"><div class="n">1</div><h3>Reach out</h3><p>Call or send the estimate form and tell us what you need.</p></div>
-      <div class="step"><div class="n">2</div><h3>Free on-site estimate</h3><p>We come look at the property and give you a straight price.</p></div>
-      <div class="step"><div class="n">3</div><h3>We do the work</h3><p>We show up on time, do it right, and clean up after ourselves.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="faq">
-  <div class="wrap" style="max-width:760px">
-    <h2>Good to know</h2>
-    <p class="sub">Straight answers before you call.</p>
-    <details><summary>Can you save my overgrown bushes?</summary><p>Usually, yes — most overgrown shrubs can be cut back and reshaped. We'll be straight with you about what will bounce back and what won't.</p></details>
-    <details><summary>When's the best time to trim?</summary><p>It depends on the plant. We trim for both health and shape, and we'll tell you if something is better left until a different season.</p></details>
-    <details><summary>Do you offer regular upkeep?</summary><p>Yes — set up recurring visits and your hedges and beds stay sharp without you thinking about it.</p></details>
-  </div>
-</section>
-
-<div class="call-band">
-  <h2>Hedges taking over?</h2>
-  <p>Talk to a real person about your project today.</p>
-  <a class="btn" href="tel:+18504801332">Call (850) 480-1332</a>
-</div>
-
-<footer>
-  <div class="wrap">
-    <p><strong style="color:#fff">JC Landscaping Professionals</strong> · Pensacola, FL</p>
-    <p class="flinks">
-      <a href="sod-installation.html">Sod Installation</a>
-      <a href="irrigation.html">Irrigation</a>
-      <a href="lawn-care.html">Lawn Care</a>
-      <a href="privacy-fencing.html">Wood Fencing</a>
-      <a href="landscaping.html">Landscaping</a>
-      <a href="flower-beds.html">Flower Beds</a>
-      <a href="/contact">Contact</a>
-    </p>
-    <p style="margin-top:8px"><a href="tel:+18504801332">(850) 480-1332</a></p>
-    <p style="margin-top:8px; opacity:.7">© 2026 JC Landscaping Professionals. All rights reserved.</p>
+    <p class="footnote">© 2026 JC Landscaping Professionals · Pensacola, Florida · Serving Escambia and Santa Rosa counties</p>
   </div>
 </footer>
-
-<script>
-  (function () {
-    var header = document.querySelector('header');
-    var burger = document.getElementById('burger');
-    burger.addEventListener('click', function () { header.classList.toggle('open'); });
-    document.querySelectorAll('.dropbtn').forEach(function (b) {
-      b.addEventListener('click', function () {
-        if (window.innerWidth <= 900) b.parentElement.classList.toggle('open');
-      });
-    });
-    document.querySelectorAll('.menu a').forEach(function (a) {
-      a.addEventListener('click', function () { header.classList.remove('open'); });
-    });
-  })();
-</script>
+<div class="mobile-quote" aria-label="Quick contact"><a class="button" href="/contact.html#estimate">Free estimate <span aria-hidden="true">↗</span></a><a class="button button--quiet" href="tel:+18504801332">Call us</a></div>
 </body>
 </html>
